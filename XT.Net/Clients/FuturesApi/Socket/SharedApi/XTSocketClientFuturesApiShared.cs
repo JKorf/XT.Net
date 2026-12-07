@@ -45,7 +45,8 @@ namespace XT.Net.Clients.FuturesApi
                 SubscribeFuturesOrderOptions,
                 SubscribePositionOptions,
                 SubscribeMarkPriceOptions,
-                SubscribeIndexPriceOptions
+                SubscribeIndexPriceOptions,
+                SubscribeIncrementalOrderBookOptions
                 );
         }
 

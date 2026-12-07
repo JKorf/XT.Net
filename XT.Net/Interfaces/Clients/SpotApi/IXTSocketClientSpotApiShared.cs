@@ -28,7 +28,8 @@ namespace XT.Net.Interfaces.Clients.SpotApi
         ISubscribeTickerSocket,
         ISubscribeTradesSocket,
         ISubscribeUserTradesSocket,
-        ISubscribeSpotOrdersSocket
+        ISubscribeSpotOrdersSocket,
+        ISubscribeIncrementalOrderBookSocket
     {
     }
 }

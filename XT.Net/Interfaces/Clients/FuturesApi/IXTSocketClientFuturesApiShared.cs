@@ -32,7 +32,8 @@ namespace XT.Net.Interfaces.Clients.FuturesApi
         ISubscribeFuturesOrdersSocket,
         ISubscribePositionsSocket,
         ISubscribeMarkPriceSocket,
-        ISubscribeIndexPriceSocket
+        ISubscribeIndexPriceSocket,
+        ISubscribeIncrementalOrderBookSocket
     {
     }
 }

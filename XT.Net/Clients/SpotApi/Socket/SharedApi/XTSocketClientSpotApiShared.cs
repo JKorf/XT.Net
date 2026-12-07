@@ -41,7 +41,8 @@ namespace XT.Net.Clients.SpotApi
                 SubscribeTickerOptions,
                 SubscribeTradeOptions,
                 SubscribeUserTradeOptions,
-                SubscribeSpotOrderOptions
+                SubscribeSpotOrderOptions,
+                SubscribeIncrementalOrderBookOptions
                 );
         }
 
