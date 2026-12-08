@@ -247,6 +247,13 @@ Make a one time donation in a crypto currency of your choice. If you prefer to d
 Alternatively, sponsor me on Github using [Github Sponsors](https://github.com/sponsors/JKorf). 
 
 ## Release notes
+* Version 4.11.0 - 08 Dec 2026
+    * Updated CryptoExchange.Net to v13.6.0
+    * Added XTClientOrderBookFactory and IClientOrderBookFactory DI service
+    * Added Shared API SubscribeIncrementalOrderBookOptions implementations
+    * Updated default Shared API order book limits to the max available limit
+    * Fixed some order book update property mapping
+
 * Version 4.10.0 - 27 Nov 2026
     * Updated CryptoExchange.Net to v13.4.0
     * Fixed Futures API websocket connection
