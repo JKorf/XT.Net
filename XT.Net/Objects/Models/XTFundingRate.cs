@@ -26,6 +26,16 @@ namespace XT.Net.Objects.Models
         [JsonPropertyName("fundingRate")]
         public decimal LastFundingRate { get; set; }
         /// <summary>
+        /// ["<c>upperLimit</c>"] Upper limit
+        /// </summary>
+        [JsonPropertyName("upperLimit")]
+        public decimal? UpperLimit { get; set; }
+        /// <summary>
+        /// ["<c>lowerLimit</c>"] Lower limit
+        /// </summary>
+        [JsonPropertyName("lowerLimit")]
+        public decimal? LowerLimit { get; set; }
+        /// <summary>
         /// ["<c>symbol</c>"] Symbol name
         /// </summary>
         [JsonPropertyName("symbol")]
