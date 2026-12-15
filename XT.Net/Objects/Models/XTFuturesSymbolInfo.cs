@@ -136,6 +136,36 @@ namespace XT.Net.Objects.Models
         /// </summary>
         [JsonPropertyName("collection_internal")]
         public int? CollectionInternal { get; set; }
+        /// <summary>
+        /// ["<c>short_open_interest</c>"] Short open interest
+        /// </summary>
+        [JsonPropertyName("short_open_interest")]
+        public decimal? ShortOpenInterest { get; set; }
+        /// <summary>
+        /// ["<c>short_open_interest_usd</c>"] Short open interest in USD
+        /// </summary>
+        [JsonPropertyName("short_open_interest_usd")]
+        public decimal? ShortOpenInterestInUsd { get; set; }
+        /// <summary>
+        /// ["<c>long_open_interest</c>"] Long open interest
+        /// </summary>
+        [JsonPropertyName("long_open_interest")]
+        public decimal? LongOpenInterest { get; set; }
+        /// <summary>
+        /// ["<c>long_open_interest_usd</c>"] Long open interest in USD
+        /// </summary>
+        [JsonPropertyName("long_open_interest_usd")]
+        public decimal? LongOpenInterestInUsd { get; set; }
+        /// <summary>
+        /// ["<c>open_interest_usd</c>"] Open interest in USD
+        /// </summary>
+        [JsonPropertyName("open_interest_usd")]
+        public decimal? OpenInterestUsd { get; set; }
+        /// <summary>
+        /// ["<c>funding_interval_minutes</c>"] Funding interval in minutes
+        /// </summary>
+        [JsonPropertyName("funding_interval_minutes")]
+        public int? FundingIntervalMinutes { get; set; }
     }
 
 
