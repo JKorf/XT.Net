@@ -26,24 +26,24 @@ namespace XT.Net.Objects.Models
         [JsonPropertyName("openInterestUsd")]
         public decimal OpenInterestUsd { get; set; }
         /// <summary>
-        /// ["<c>short_open_interest</c>"] Short open interest
+        /// ["<c>shortOpenInterest</c>"] Short open interest
         /// </summary>
-        [JsonPropertyName("short_open_interest")]
+        [JsonPropertyName("shortOpenInterest")]
         public decimal? ShortOpenInterest { get; set; }
         /// <summary>
-        /// ["<c>short_open_interest_usd</c>"] Short open interest in USD
+        /// ["<c>shortOpenInterestUsd</c>"] Short open interest in USD
         /// </summary>
-        [JsonPropertyName("short_open_interest_usd")]
+        [JsonPropertyName("shortOpenInterestUsd")]
         public decimal? ShortOpenInterestInUsd { get; set; }
         /// <summary>
-        /// ["<c>long_open_interest</c>"] Long open interest
+        /// ["<c>longOpenInterest</c>"] Long open interest
         /// </summary>
-        [JsonPropertyName("long_open_interest")]
+        [JsonPropertyName("longOpenInterest")]
         public decimal? LongOpenInterest { get; set; }
         /// <summary>
-        /// ["<c>long_open_interest_usd</c>"] Long open interest in USD
+        /// ["<c>longOpenInterestUsd</c>"] Long open interest in USD
         /// </summary>
-        [JsonPropertyName("long_open_interest_usd")]
+        [JsonPropertyName("longOpenInterestUsd")]
         public decimal? LongOpenInterestInUsd { get; set; }
         /// <summary>
         /// ["<c>time</c>"] Timestamp
