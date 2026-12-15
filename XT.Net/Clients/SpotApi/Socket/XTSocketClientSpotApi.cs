@@ -409,6 +409,13 @@ namespace XT.Net.Clients.SpotApi
         public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverDate = null)
             => XTExchange.FormatSymbol(baseAsset, quoteAsset, tradingMode, deliverDate);
 
+        protected override WebSocketParameters GetWebSocketParameters(string address)
+        {
+            var parameters = base.GetWebSocketParameters(address);
+            parameters.RequirePermessageDeflate = true;
+            return parameters;
+        }
+
         protected override async Task<CallResult> RevitalizeRequestAsync(Subscription subscription)
         {
             if (subscription.TokenLease == null)
