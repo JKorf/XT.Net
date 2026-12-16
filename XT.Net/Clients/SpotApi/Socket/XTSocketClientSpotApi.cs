@@ -38,7 +38,7 @@ namespace XT.Net.Clients.SpotApi
     internal partial class XTSocketClientSpotApi : SocketApiClient<XTEnvironment, XTSpotAuthenticationProvider, XTCredentials>, IXTSocketClientSpotApi
     {
         #region fields
-        private readonly XTSocketClientSpotSharedApi _sharedApi;
+        private readonly Lazy<XTSocketClientSpotSharedApi> _sharedApi;
 
         protected override ErrorMapping ErrorMapping => XTErrors.SpotSocketErrors;
         private readonly ILoggerFactory? _loggerFactory;
@@ -74,7 +74,7 @@ namespace XT.Net.Clients.SpotApi
         {
             _loggerFactory = loggerFactory;
 
-            _sharedApi = new XTSocketClientSpotSharedApi(this);
+            _sharedApi = new(() => new XTSocketClientSpotSharedApi(this));
 
             RegisterPeriodicQuery(
                 "Ping",
@@ -401,9 +401,9 @@ namespace XT.Net.Clients.SpotApi
         }
 
         /// <inheritdoc />
-        public IXTSocketClientSpotApiShared SharedClient => _sharedApi;
+        public IXTSocketClientSpotApiShared SharedClient => _sharedApi.Value;
         /// <inheritdoc />
-        public IXTSocketClientSpotSharedApi SharedApi => _sharedApi;
+        public IXTSocketClientSpotSharedApi SharedApi => _sharedApi.Value;
 
         /// <inheritdoc />
         public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverDate = null)

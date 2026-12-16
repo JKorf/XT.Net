@@ -36,7 +36,7 @@ namespace XT.Net.Clients.FuturesApi
     /// </summary>
     internal partial class XTSocketClientFuturesApi : SocketApiClient<XTEnvironment, XTFuturesAuthenticationProvider, XTCredentials>, IXTSocketClientFuturesApi
     {
-        private readonly XTSocketClientFuturesSharedApi _sharedApi;
+        private readonly Lazy<XTSocketClientFuturesSharedApi> _sharedApi;
         private readonly ILoggerFactory? _loggerFactory;
         private XTRestClient? _tokenClient;
         internal TokenManager TokenManager { get; }
@@ -69,7 +69,7 @@ namespace XT.Net.Clients.FuturesApi
         {
             _loggerFactory = loggerFactory;
 
-            _sharedApi = new XTSocketClientFuturesSharedApi(this);
+            _sharedApi = new(() => new XTSocketClientFuturesSharedApi(this));
 
             RegisterPeriodicQuery(
                 "Ping",
@@ -594,9 +594,9 @@ namespace XT.Net.Clients.FuturesApi
         }
 
         /// <inheritdoc />
-        public IXTSocketClientFuturesApiShared SharedClient => _sharedApi;
+        public IXTSocketClientFuturesApiShared SharedClient => _sharedApi.Value;
         /// <inheritdoc />
-        public IXTSocketClientFuturesSharedApi SharedApi => _sharedApi;
+        public IXTSocketClientFuturesSharedApi SharedApi => _sharedApi.Value;
 
         /// <inheritdoc />
         public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverDate = null)
