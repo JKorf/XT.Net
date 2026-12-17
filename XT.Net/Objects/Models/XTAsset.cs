@@ -55,6 +55,11 @@ namespace XT.Net.Objects.Models
         [JsonPropertyName("displayName")]
         public string DisplayName { get; set; } = string.Empty;
         /// <summary>
+        /// ["<c>coinGeckoName</c>"] CoinGecko name
+        /// </summary>
+        [JsonPropertyName("coinGeckoName")]
+        public string CoinGeckoName { get; set; } = string.Empty;
+        /// <summary>
         /// ["<c>type</c>"] Type
         /// </summary>
         [JsonPropertyName("type")]
